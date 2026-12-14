@@ -1,86 +1,129 @@
-# 👋 Hi, I'm 黄俊翔 (Huang Junxiang)
+<div align="center">
 
-> 福州大学 · 数据科学与大数据技术 · 2023级本科生  
-> 对 AI 应用落地充满好奇，正在努力成为一名既能写代码、又能讲清楚“为什么”的工程师。
+<!-- 顶部横幅：改图片地址即可换成自己的 -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:0EA5E9&height=200&section=header&text=H3HN&fontSize=56&fontColor=ffffff&animation=fadeIn&desc=Huang%20Junxiang%20%7C%20Data%20Science%20%26%20Big%20Data&descSize=16&descAlignY=78" width="100%" alt="header"/>
 
----
+### 你好，我是黄俊翔 👋
 
-## 🧑 关于我
+**福州大学 · 计算机与大数据学院 · 数据科学与大数据技术**  ·  2024 级（大三上）
 
-我是一名来自福州大学数据科学与大数据技术专业的大三学生。平时喜欢：
+`数据工程` · `大数据组件` · `AI 应用 / Agent` · `数据采集` · `数据库系统`
 
-- 🎵 **听音乐**：偏爱华语流行和轻音乐，代码写累的时候，音乐是最好的充电方式。
-- 🏸 **打羽毛球**：每周至少打两次球，享受运动后大脑放空的感觉，也让我保持了不错的体能。
-- ☕ **偶尔捣鼓咖啡**：假期喜欢在家手冲咖啡，虽然技术一般，但很享受这个过程。
+<a href="https://github.com/H3HN"><img src="https://img.shields.io/badge/GitHub-H3HN-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/></a>
+<a href="mailto:102402125@fzu.edu.cn"><img src="https://img.shields.io/badge/Email-102402125@fzu.edu.cn-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
+<img src="https://komarev.com/ghpvc/?username=H3HN&style=flat-square&color=0EA5E9" alt="views"/>
 
-我好奇心比较强，喜欢把学到的技术用到实际问题上。大二暑假进入一家科技公司实习，第一次真正接触到了 **LangChain**、**LlamaIndex** 和 **Agent** 开发，被“让模型自己调用工具”这件事深深吸引，也从此确定了自己想往 AI 应用方向发展的念头。
-
----
-
-## 🛠️ 技能与成果
-
-### 已掌握的专业能力
-
-- **编程语言**：Java（主要）、Python（熟悉，用于数据处理与脚本开发）、SQL
-- **Java 相关**：面向对象设计、集合框架、多线程、IO 流、Swing GUI
-- **Python 相关**：Flask、urllib/requests、Playwright 爬虫、NumPy/Pandas 基础
-- **数据与工程**：MySQL 基础、Linux 常用命令、Git 版本控制
-- **AI 应用工具**：LangChain（Chain/Agent/Tool）、LlamaIndex（文档索引与问答）、DeepSeek API 接入、Hugging Face 推理 API
-
-### 实践经历
-
-| 时间 | 经历 | 主要工作 |
-|------|------|----------|
-| 2025.07 - 2025.08 | 福州半云科技 · 产品研发部（实习） | 学习 RAG 与 Agent，用 LangChain + DeepSeek 搭建自动化新闻爬取 Agent；用 LlamaIndex + 本地嵌入模型搭建内部文档问答原型 |
-| 2025.03 - 2025.06 | 课程项目：学生成绩管理系统（Java） | 负责整体架构设计，使用文件存储实现数据持久化，完成 GUI 界面与异常处理 |
-| 2024.09 - 2025.01 | 校级数学建模竞赛 | 参与数据处理与模型建立，学习了用 Python 进行数学建模与可视化的基本方法 |
-
-### 正在学习 / 感兴趣的方向
-
-- 大模型应用开发（RAG、Agent、多工具协作）
-- 自动化爬虫与数据清洗
-- 软件工程规范（设计模式、测试驱动开发）
-- 前端基础（正在补 HTML/CSS/JavaScript，想能独立做出可交互的 demo）
-
-### 还欠缺的能力
-
-- 深入理解大模型底层原理（目前只停留在调用层面）
-- 大型项目的架构设计与团队协作经验
-- Linux 环境下的部署与运维能力
+</div>
 
 ---
 
-## 🚀 未来三年规划
+## 🧑‍💻 关于我
 
-**目标：本科毕业后直接就业，方向为「AI 应用开发 / 数据工程」。**
-
-### 大三（2025-2026）
-
-- 夯实专业核心课程，保持 GPA 稳定。
-- 继续深入学习 LangChain / LlamaIndex 生态，至少完成一个完整的 AI 应用项目。
-- 补齐前端基础，能做到独立开发简单前后端交互应用。
-- 尝试参加 1-2 个编程类或 AI 类竞赛，积累项目经历。
-
-### 大四（2026-2027）
-
-- 秋招前完成 2-3 段高质量实习，目标岗位：AI 应用开发工程师 / 数据开发工程师。
-- 持续维护个人博客和 GitHub，记录学习过程，形成个人技术品牌。
-- 准备技术面试：数据结构与算法、Java/Python 基础、项目深挖、系统设计入门。
-
-### 毕业后 1-2 年（2027-2029）
-
-- 进入一家重视技术成长的公司，从业务开发做起，逐渐深入 AI 应用架构。
-- 争取独立负责一个模块或小项目，积累从需求到上线的完整经验。
-- 持续学习，保持对新技术的好奇心，希望未来能成为一名“懂业务的 AI 工程师”。
+- 🎓 福州大学 **计算机与大数据学院** · **数据科学与大数据技术**专业 · 2024 级
+- 🔭 同时在做两条线：**大数据数据工程**（Hadoop 生态 / Spark / 数据仓库）与 **AI 应用开发**（RAG / 多工具 Agent / 自动科研智能体）
+- 🛠️ 前端到后端都能动手：FastAPI / Flask 写接口，原生 HTML/CSS/JS 与 React + Vite 写工作台，openGauss / MySQL / SQLite 管数据
+- 📌 这个主页放着我的**技术栈全景**与**课程项目 / 开源实践**
+- 📫 有问题欢迎在 Issues 里交流，或发邮件到 `102402125@fzu.edu.cn`
 
 ---
 
-## 📫 联系方式
+## 🛠️ 技术栈全景
 
-- GitHub：[https://github.com/H3HN](https://github.com/H3HN)
-- 博客园：[https://www.cnblogs.com/hehn]([https://www.cnblogs.com/hehn])
-- 邮箱：1377603261@qq.com
+### 数据科学与大数据
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=matplotlib&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
+
+### 大数据组件
+
+![Hadoop](https://img.shields.io/badge/Hadoop-66CCFF?style=for-the-badge&logo=apachehadoop&logoColor=black)
+![HDFS](https://img.shields.io/badge/HDFS-2C2C2C?style=for-the-badge&logo=apachehadoop&logoColor=white)
+![MapReduce](https://img.shields.io/badge/MapReduce-FF7A00?style=for-the-badge&logo=apache&logoColor=white)
+![HBase](https://img.shields.io/badge/HBase-8B1A1A?style=for-the-badge&logo=apachehbase&logoColor=white)
+![Hive](https://img.shields.io/badge/Hive-FDEE21?style=for-the-badge&logo=apachehive&logoColor=black)
+![Spark](https://img.shields.io/badge/Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
+![Sqoop](https://img.shields.io/badge/Sqoop-4B5563?style=for-the-badge&logo=apache&logoColor=white)
+![Flume](https://img.shields.io/badge/Flume-4B5563?style=for-the-badge&logo=apache&logoColor=white)
+
+### 后端与数据库
+
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![openGauss](https://img.shields.io/badge/openGauss-5.0.1-1E3A8A?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-025E8C?style=for-the-badge&logo=postgresql&logoColor=white)
+![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
+
+### 前端
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript%20ES6-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React%2019-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![Tailwind](https://img.shields.io/badge/Tailwind%20v4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![ECharts](https://img.shields.io/badge/ECharts-AA344D?style=for-the-badge&logo=apacheecharts&logoColor=white)
+
+### AI 应用与智能体
+
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![LlamaIndex](https://img.shields.io/badge/LlamaIndex-6B46C1?style=for-the-badge&logo=llama&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG-2563EB?style=for-the-badge&logo=semantic-release&logoColor=white)
+![Agent](https://img.shields.io/badge/Agent%20Tool%20Calling-7C3AED?style=for-the-badge&logo=bot&logoColor=white)
+![DeepSeek](https://img.shields.io/badge/DeepSeek%20API-4D6BFE?style=for-the-badge&logo=deepseek&logoColor=white)
+![DeepLearning](https://img.shields.io/badge/CNN%20%E5%9B%BE%E5%83%8F%E5%88%86%E5%89%B2-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+
+### 系统与工具
+
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![C](https://img.shields.io/badge/C%20%E7%B3%BB%E7%BB%9F%E7%BC%96%E7%A8%8B-00599C?style=for-the-badge&logo=c&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![HuaweiCloud](https://img.shields.io/badge/%E5%8D%8E%E4%B8%BA%E4%BA%91%20ECS-C7000A?style=for-the-badge&logo=huawei&logoColor=white)
+![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=for-the-badge&logo=latex&logoColor=white)
+
+> 以上均为**亲手完成过项目/作业**的技术；另外还修过计算机网络、计算机操作系统、计算方法、运筹学等课程（有课程作业与实验报告）。
 
 ---
 
-*最后更新：2026年9月*
+## 🚀 精选项目
+
+| 项目 | 技术栈 | 一句话 |
+|---|---|---|
+| 🧮 **[kaoyan-english-agent](https://github.com/H3HN/kaoyan-english-agent)** | FastAPI · SQLite · React 19 · Vite · Tailwind v4 · LLM Agent | 考研英语阅读训练工作台：**领域知识库 + 四个工具 + 三类工作流**，支持 PDF 自动导入、学习计划与多用户隔离（72 篇题库 / 360 题 / 1362 句） |
+| 💰 **[expense-book](https://github.com/H3HN/expense-book)** | FastAPI · SQLite3 · 原生 ES Modules | 《软件工程》现场编程：前后端分离记账本，9 组 REST API、SQLite + JSON 双写备份、自然语言一句话记账、CSV 导入导出，**58 项 pytest 全绿** |
+| 🎒 **[102402125-102402124](https://github.com/H3HN/102402125-102402124)** | 原生 HTML/CSS/JS · localStorage | 纯前端**校园失物招领**：结对编程作品，含 21 个浏览器/Node 单元测试 |
+| 🗄️ **[fzu-database-practice](https://github.com/H3HN/fzu-database-practice)** *(本地仓库)* | openGauss 5.0 · FastAPI · psycopg2 · 手写 ES Modules + ECharts | 华为云 ECS 上部署 openGauss，完成权限/存储过程/触发器/`gs_dump` 备份，并开发**校园图书借阅管理系统**（借阅/续借/超期计费/统计报表/操作日志） |
+| ☕ **茶链数智 · 闽茶渠道比价平台** *(课程小组项目)* | Flask · SQLite/MySQL · RAG · Agent · 原生前端 · 华为云部署 | 第 13 组项目 E 部分（平台/智能体/部署）：7 个页面 + 福建产区地图 + 风险智能体，知识库 27 篇/202 片段（50 题 RAG Recall@5 **0.98**），智能体 6 工具（20 题完成率 **1.00**），44 条 pytest + 并发压测 |
+| 🔬 **JiuwenSwarm · Sci Agent** *(课程小组项目)* | Python · BFTS 树搜索 · 沙箱子进程 · LaTeX 编译 · 网页控制台 | 端到端**自动科研智能体**：多源文献精读 → 方法形式化 → 沙箱实验与消融 → 统计 → 双语论文撰写与双轮三视角审稿 → PDF |
+| 🩺 **BUSI 乳腺超声病灶分割** *(课程小组项目)* | PyTorch · NumPy · OpenCV | 对 647 张病变超声图训练分割网络，**BCE vs BCE+Dice** 消融，近重复分组划分 + 组 bootstrap 置信区间 |
+| ⚙️ **大数据基础实践** *(课程项目)* | Hadoop 3.4.1 · HDFS · MapReduce · HBase 2.6 · Hive 4.0 · Spark 3.5 | 从单机/伪分布式到全分布式集群搭建，HDFS 操作、MapReduce 编程（3 个作业）、HBase 交互、Hive（含 Java UDF `OrderLevelUDF`）、Spark RDD 编程 |
+| 🖼️ **医学图像处理 · 模拟 CT 分割** *(课程项目)* | Python · NumPy · 算法实现 | 生成模拟 CT，**Sobel 边缘检测 / Otsu 与二维最大熵阈值 / 区域生长** 三种分割算法对比实验 |
+| 🧪 **机器学习系列实验** *(课程作业)* | Python · scikit-learn · matplotlib | KNN（Iris / 人脸）、K-Means 聚类、**PCA 特征脸**、降维可视化、PCA 性能评估等 |
+| 📊 **数据建模 / 运筹学 / 数值计算** *(课程作业)* | Python · R | 数据建模与可视化、线性规划与单纯形法、插值/数值积分/牛顿迭代等数值方法 |
+
+---
+
+## 📈 GitHub 数据
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=H3HN&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&locale=cn" alt="stats"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=H3HN&layout=compact&theme=tokyonight&hide_border=true&locale=cn&langs_count=8" alt="top-langs"/>
+</div>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=H3HN&theme=tokyo-night&hide_border=true&area=true" width="95%" alt="activity"/>
+</div>
+
+---
+
+<div align="center">
+  <sub>⭐ 如果我的项目对你有帮助，欢迎点个 Star · 欢迎交流数据工程与 AI 应用 😄</sub>
+</div>
