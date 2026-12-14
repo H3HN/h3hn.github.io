@@ -1,16 +1,16 @@
 <div align="center">
 
-<!-- 顶部横幅：改图片地址即可换成自己的 -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:0EA5E9&height=200&section=header&text=H3HN&fontSize=56&fontColor=ffffff&animation=fadeIn&desc=Huang%20Junxiang%20%7C%20Data%20Science%20%26%20Big%20Data&descSize=16&descAlignY=78" width="100%" alt="header"/>
+<!-- 顶部横幅：本地图片，不依赖第三方服务 -->
+<img src="./assets/banner.png" width="100%" alt="H3HN banner"/>
 
-### 你好，我是黄俊翔 👋
+## 你好，我是黄俊翔 👋
 
-**福州大学 · 计算机与大数据学院 · 数据科学与大数据技术**  ·  2024 级（大三上）
+**福州大学 · 计算机与大数据学院 · 数据科学与大数据技术** · 2024 级（大三上）
 
 `数据工程` · `大数据组件` · `AI 应用 / Agent` · `数据采集` · `数据库系统`
 
 <a href="https://github.com/H3HN"><img src="https://img.shields.io/badge/GitHub-H3HN-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/></a>
-<a href="mailto:102402125@fzu.edu.cn"><img src="https://img.shields.io/badge/Email-102402125@fzu.edu.cn-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="mailto:102402125@fzu.edu.cn"><img src="https://img.shields.io/badge/Email-102402125%40fzu.edu.cn-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
 <img src="https://komarev.com/ghpvc/?username=H3HN&style=flat-square&color=0EA5E9" alt="views"/>
 
 </div>
@@ -19,11 +19,28 @@
 
 ## 🧑‍💻 关于我
 
+<table>
+<tr>
+<td width="72%" valign="top">
+
 - 🎓 福州大学 **计算机与大数据学院** · **数据科学与大数据技术**专业 · 2024 级
 - 🔭 同时在做两条线：**大数据数据工程**（Hadoop 生态 / Spark / 数据仓库）与 **AI 应用开发**（RAG / 多工具 Agent / 自动科研智能体）
 - 🛠️ 前端到后端都能动手：FastAPI / Flask 写接口，原生 HTML/CSS/JS 与 React + Vite 写工作台，openGauss / MySQL / SQLite 管数据
 - 📌 这个主页放着我的**技术栈全景**与**课程项目 / 开源实践**
 - 📫 有问题欢迎在 Issues 里交流，或发邮件到 `102402125@fzu.edu.cn`
+
+</td>
+<td width="28%" align="center" valign="top">
+
+<!-- 头像：把 photo.jpg 传到仓库 assets/ 目录后，取消下一行注释即可显示 -->
+<!-- <img src="./assets/photo.jpg" width="140" style="border-radius:50%" alt="avatar"/> -->
+<img src="https://avatars.githubusercontent.com/u/62414064?v=4" width="140" style="border-radius:50%" alt="avatar"/>
+
+<sub>暂时使用 GitHub 头像<br/>（换成个人照片见下方说明）</sub>
+
+</td>
+</tr>
+</table>
 
 ---
 
@@ -55,7 +72,7 @@
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-![openGauss](https://img.shields.io/badge/openGauss-5.0.1-1E3A8A?style=for-the-badge&logo=postgresql&logoColor=white)
+![openGauss](https://img.shields.io/badge/openGauss%205.0-1E3A8A?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-025E8C?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
@@ -100,7 +117,7 @@
 | 🧮 **[kaoyan-english-agent](https://github.com/H3HN/kaoyan-english-agent)** | FastAPI · SQLite · React 19 · Vite · Tailwind v4 · LLM Agent | 考研英语阅读训练工作台：**领域知识库 + 四个工具 + 三类工作流**，支持 PDF 自动导入、学习计划与多用户隔离（72 篇题库 / 360 题 / 1362 句） |
 | 💰 **[expense-book](https://github.com/H3HN/expense-book)** | FastAPI · SQLite3 · 原生 ES Modules | 《软件工程》现场编程：前后端分离记账本，9 组 REST API、SQLite + JSON 双写备份、自然语言一句话记账、CSV 导入导出，**58 项 pytest 全绿** |
 | 🎒 **[102402125-102402124](https://github.com/H3HN/102402125-102402124)** | 原生 HTML/CSS/JS · localStorage | 纯前端**校园失物招领**：结对编程作品，含 21 个浏览器/Node 单元测试 |
-| 🗄️ **[fzu-database-practice](https://github.com/H3HN/fzu-database-practice)** *(本地仓库)* | openGauss 5.0 · FastAPI · psycopg2 · 手写 ES Modules + ECharts | 华为云 ECS 上部署 openGauss，完成权限/存储过程/触发器/`gs_dump` 备份，并开发**校园图书借阅管理系统**（借阅/续借/超期计费/统计报表/操作日志） |
+| 🗄️ **fzu-database-practice** *(本地仓库，未公开)* | openGauss 5.0 · FastAPI · psycopg2 · 手写 ES Modules + ECharts | 华为云 ECS 上部署 openGauss，完成权限/存储过程/触发器/`gs_dump` 备份，并开发**校园图书借阅管理系统**（借阅/续借/超期计费/统计报表/操作日志） |
 | ☕ **茶链数智 · 闽茶渠道比价平台** *(课程小组项目)* | Flask · SQLite/MySQL · RAG · Agent · 原生前端 · 华为云部署 | 第 13 组项目 E 部分（平台/智能体/部署）：7 个页面 + 福建产区地图 + 风险智能体，知识库 27 篇/202 片段（50 题 RAG Recall@5 **0.98**），智能体 6 工具（20 题完成率 **1.00**），44 条 pytest + 并发压测 |
 | 🔬 **JiuwenSwarm · Sci Agent** *(课程小组项目)* | Python · BFTS 树搜索 · 沙箱子进程 · LaTeX 编译 · 网页控制台 | 端到端**自动科研智能体**：多源文献精读 → 方法形式化 → 沙箱实验与消融 → 统计 → 双语论文撰写与双轮三视角审稿 → PDF |
 | 🩺 **BUSI 乳腺超声病灶分割** *(课程小组项目)* | PyTorch · NumPy · OpenCV | 对 647 张病变超声图训练分割网络，**BCE vs BCE+Dice** 消融，近重复分组划分 + 组 bootstrap 置信区间 |
