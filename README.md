@@ -3,16 +3,18 @@
 <!-- 顶部横幅：本地图片，不依赖第三方服务 -->
 <img src="./assets/banner.png" width="100%" alt="H3HN banner"/>
 
+</div>
+
 ## 你好，我是黄俊翔 👋
 
 **福州大学 · 计算机与大数据学院 · 数据科学与大数据技术** · 2024 级（大三上）
 
 `数据工程` · `大数据组件` · `AI 应用 / Agent` · `数据采集` · `数据库系统`
 
+<div align="center">
 <a href="https://github.com/H3HN"><img src="https://img.shields.io/badge/GitHub-H3HN-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/></a>
 <a href="mailto:102402125@fzu.edu.cn"><img src="https://img.shields.io/badge/Email-102402125%40fzu.edu.cn-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
 <img src="https://komarev.com/ghpvc/?username=H3HN&style=flat-square&color=0EA5E9" alt="views"/>
-
 </div>
 
 ---
@@ -23,11 +25,11 @@
 <tr>
 <td width="72%" valign="top">
 
-- 🎓 福州大学 **计算机与大数据学院** · **数据科学与大数据技术**专业 · 2024 级
-- 🔭 同时在做两条线：**大数据数据工程**（Hadoop 生态 / Spark / 数据仓库）与 **AI 应用开发**（RAG / 多工具 Agent / 自动科研智能体）
-- 🛠️ 前端到后端都能动手：FastAPI / Flask 写接口，原生 HTML/CSS/JS 与 React + Vite 写工作台，openGauss / MySQL / SQLite 管数据
-- 📌 这个主页放着我的**技术栈全景**与**课程项目 / 开源实践**
-- 📫 有问题欢迎在 Issues 里交流，或发邮件到 `102402125@fzu.edu.cn`
+🎓 福州大学 <b>计算机与大数据学院</b> · <b>数据科学与大数据技术</b>专业 · 2024 级<br/>
+🔭 同时在做两条线：<b>大数据数据工程</b>（Hadoop 生态 / Spark / 数据仓库）与 <b>AI 应用开发</b>（RAG / 多工具 Agent / 自动科研智能体）<br/>
+🛠️ 前端到后端都能动手：FastAPI / Flask 写接口，原生 HTML/CSS/JS 与 React + Vite 写工作台，openGauss / MySQL / SQLite 管数据<br/>
+📌 这个主页放着我的<b>技术栈全景</b>与<b>课程项目 / 开源实践</b><br/>
+📫 有问题欢迎在 Issues 里交流，或发邮件到 <code>102402125@fzu.edu.cn</code>
 
 </td>
 <td width="28%" align="center" valign="top">
@@ -35,8 +37,6 @@
 <!-- 头像：把 photo.jpg 传到仓库 assets/ 目录后，取消下一行注释即可显示 -->
 <!-- <img src="./assets/photo.jpg" width="140" style="border-radius:50%" alt="avatar"/> -->
 <img src="https://avatars.githubusercontent.com/u/62414064?v=4" width="140" style="border-radius:50%" alt="avatar"/>
-
-<sub>暂时使用 GitHub 头像<br/>（换成个人照片见下方说明）</sub>
 
 </td>
 </tr>
@@ -47,6 +47,8 @@
 ## 🛠️ 技术栈全景
 
 ### 数据科学与大数据
+
+> 以下均为**亲手完成过项目/作业**的技术；另外还修过计算机网络、计算机操作系统、计算方法、运筹学等课程（有课程作业与实验报告）。
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
@@ -105,8 +107,6 @@
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![HuaweiCloud](https://img.shields.io/badge/%E5%8D%8E%E4%B8%BA%E4%BA%91%20ECS-C7000A?style=for-the-badge&logo=huawei&logoColor=white)
 ![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=for-the-badge&logo=latex&logoColor=white)
-
-> 以上均为**亲手完成过项目/作业**的技术；另外还修过计算机网络、计算机操作系统、计算方法、运筹学等课程（有课程作业与实验报告）。
 
 ---
 
