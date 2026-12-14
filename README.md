@@ -13,7 +13,7 @@
 
 <div align="center">
 <a href="https://github.com/H3HN"><img src="https://img.shields.io/badge/GitHub-H3HN-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/></a>
-<a href="mailto:102402125@fzu.edu.cn"><img src="https://img.shields.io/badge/Email-102402125%40fzu.edu.cn-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="mailto:1377603261@qq.com"><img src="https://img.shields.io/badge/Email-1377603261%40qq.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
 <img src="https://komarev.com/ghpvc/?username=H3HN&style=flat-square&color=0EA5E9" alt="views"/>
 </div>
 
@@ -29,14 +29,12 @@
 🔭 同时在做两条线：<b>大数据数据工程</b>（Hadoop 生态 / Spark / 数据仓库）与 <b>AI 应用开发</b>（RAG / 多工具 Agent / 自动科研智能体）<br/>
 🛠️ 前端到后端都能动手：FastAPI / Flask 写接口，原生 HTML/CSS/JS 与 React + Vite 写工作台，openGauss / MySQL / SQLite 管数据<br/>
 📌 这个主页放着我的<b>技术栈全景</b>与<b>课程项目 / 开源实践</b><br/>
-📫 有问题欢迎在 Issues 里交流，或发邮件到 <code>102402125@fzu.edu.cn</code>
+📫 有问题欢迎在 Issues 里交流，或发邮件到 <code>1377603261@qq.com</code>
 
 </td>
 <td width="28%" align="center" valign="top">
 
-<!-- 头像：把 photo.jpg 传到仓库 assets/ 目录后，取消下一行注释即可显示 -->
-<!-- <img src="./assets/photo.jpg" width="140" style="border-radius:50%" alt="avatar"/> -->
-<img src="https://avatars.githubusercontent.com/u/62414064?v=4" width="140" style="border-radius:50%" alt="avatar"/>
+<img src="./assets/avatar.jpg" width="140" style="border-radius:50%" alt="avatar"/>
 
 </td>
 </tr>
